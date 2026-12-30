@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regulamin – Dragon Swoop</title><style>
+:root{color-scheme:light dark}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.65;max-width:760px;margin:0 auto;padding:32px 20px 64px;color:#1e293b;background:#fff}
+@media(prefers-color-scheme:dark){body{color:#e2e8f0;background:#0f172a}a{color:#93c5fd}mark{background:#854d0e;color:#fef3c7}}
+h1{font-size:1.9rem;margin-bottom:4px}h2{font-size:1.2rem;margin-top:2rem}
+.meta{color:#64748b;font-size:.9rem;margin-bottom:2rem}
+mark{background:#fef08a;padding:0 3px;border-radius:3px}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+a{overflow-wrap:anywhere}</style></head><body>
+<p style="font-size:.9rem"><strong>Polski</strong> · <a href="terms.html">English</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a></p>
+<h1>Regulamin</h1>
+<p class="meta">Gra mobilna „Dragon Swoop” · Data ostatniej aktualizacji: 30 grudnia 2026</p>
+
+<h2>§ 1. Postanowienia ogólne</h2>
+<ol>
+<li>Regulamin określa zasady korzystania z gry mobilnej „Dragon Swoop” (dalej: „Gra”).</li>
+<li>Usługodawcą jest Przemysław Nowotniak (dalej: „Wydawca”). Kontakt: <a href="mailto:mobique.studio@gmail.com">mobique.studio@gmail.com</a>.</li>
+<li>Użytkownikiem jest każda osoba, która zainstalowała Grę i z niej korzysta (dalej: „Użytkownik”). Konsumentem jest Użytkownik będący osobą fizyczną, który korzysta z Gry w celu niezwiązanym bezpośrednio z jego działalnością gospodarczą lub zawodową.</li>
+<li>Umowa zostaje zawarta, gdy Użytkownik zaakceptuje Regulamin przy pierwszym uruchomieniu Gry. Użytkownik może ją zakończyć w każdej chwili, odinstalowując Grę.</li>
+<li>Osoba niepełnoletnia powinna zapoznać się z Regulaminem razem z rodzicem lub opiekunem. Osoba poniżej 13. roku życia może korzystać z Gry za ich zgodą.</li>
+<li>Zasady dotyczące danych opisuje Polityka prywatności, dostępna w Ustawieniach Gry oraz pod adresem <a href="https://przemo98156.github.io/dragon-swoop/polityka-prywatnosci.html">https://przemo98156.github.io/dragon-swoop/polityka-prywatnosci.html</a>.</li>
+</ol>
+
+<h2>§ 2. Wymagania techniczne</h2>
+<ol>
+<li>Do korzystania z Gry potrzebne jest urządzenie z systemem Android w wersji 8.0 lub nowszej, z ekranem dotykowym.</li>
+<li>Gra działa bez połączenia z internetem. Połączenie jest potrzebne do pobrania i aktualizacji Gry, wystawienia oceny oraz wysłania wiadomości lub wyniku.</li>
+</ol>
+
+<h2>§ 3. Zasady korzystania</h2>
+<ol>
+<li>Gra jest bezpłatna. Nie zawiera reklam ani zakupów.</li>
+<li>Wydawca udziela Użytkownikowi bezpłatnej, niewyłącznej i nieprzenoszalnej licencji na korzystanie z Gry na własnych urządzeniach do celów osobistych. Użytkownik może nagrywać i publikować rozgrywkę, także zarobkowo.</li>
+<li>Użytkownik korzysta z Gry zgodnie z prawem i Regulaminem. Nie wolno dostarczać treści bezprawnych, w szczególności w wiadomościach do Wydawcy.</li>
+<li>Nie wolno rozpowszechniać zmienionych kopii Gry ani podawać się za jej wydawcę. Nie ogranicza to uprawnień, których prawo nie pozwala wyłączyć, ani praw wynikających z licencji open source.</li>
+</ol>
+
+<h2>§ 4. Klejnoty, smoki i postęp</h2>
+<ol>
+<li>Klejnoty, smoki, misje i nagrody są elementami rozgrywki. Zdobywa się je wyłącznie w Grze, nie można ich kupić, sprzedać, wymienić na pieniądze ani przekazać innej osobie.</li>
+<li>Postęp jest zapisywany na urządzeniu Użytkownika. Odinstalowanie Gry, wyczyszczenie jej danych, awaria lub utrata urządzenia mogą spowodować jego utratę, jeśli nie ma kopii zapasowej systemu. Wydawca nie ma dostępu do postępu i nie może go odtworzyć.</li>
+<li>Aktualizacje mogą zmieniać poziom trudności, ceny w klejnotach i inne zasady rozgrywki.</li>
+</ol>
+
+<h2>§ 5. Bezpieczna gra</h2>
+<ol>
+<li>Gra zawiera szybki ruch, błyski i migające elementy. U niewielkiej części osób mogą one wywołać napad padaczkowy, także u osób, które wcześniej go nie miały. Jeśli Ty lub ktoś w Twojej rodzinie ma padaczkę fotogenną, skonsultuj się z lekarzem przed rozpoczęciem gry. Przerwij grę natychmiast, gdy pojawią się zawroty głowy, zaburzenia widzenia, drgawki lub dezorientacja.</li>
+<li>Rób regularne przerwy. Nie graj podczas prowadzenia pojazdu, przechodzenia przez ulicę ani w innych sytuacjach wymagających uwagi.</li>
+</ol>
+
+<h2>§ 6. Prawa autorskie i licencje</h2>
+<ol>
+<li>Gra, jej kod, grafiki, muzyka, dźwięki i nazwa są chronione prawem i należą do Wydawcy, z wyjątkiem elementów wymienionych poniżej.</li>
+<li>Gra korzysta z materiałów udostępnionych na wolnych licencjach:</li>
+</ol>
+<ul>
+<li>krój pisma Baloo 2 – Copyright 2019 The Baloo 2 Project Authors, licencja SIL Open Font License 1.1;</li>
+<li>biblioteka standardowa Kotlin – Copyright 2010–2024 JetBrains s.r.o. and Kotlin Programming Language contributors, licencja Apache License 2.0.</li>
+</ul>
+<ol start="3">
+<li>Pełne teksty tych licencji znajdują się w Grze: Ustawienia → Licencje.</li>
+</ol>
+
+<h2>§ 7. Odpowiedzialność</h2>
+<ol>
+<li>Wydawca dokłada starań, aby Gra działała poprawnie, ale nie gwarantuje, że będzie działać bez błędów i przerw na każdym urządzeniu.</li>
+<li>W granicach dozwolonych przez prawo Wydawca nie odpowiada za utratę postępu ani za szkody wynikające z korzystania z Gry niezgodnie z Regulaminem lub z przyczyn leżących po stronie urządzenia, systemu albo sklepu z aplikacjami.</li>
+<li>Regulamin nie wyłącza ani nie ogranicza odpowiedzialności za szkodę wyrządzoną umyślnie, za szkodę na osobie ani praw przysługujących konsumentom na podstawie przepisów.</li>
+</ol>
+
+<h2>§ 8. Reklamacje</h2>
+<ol>
+<li>Reklamacje można zgłaszać e-mailem na adres <a href="mailto:mobique.studio@gmail.com">mobique.studio@gmail.com</a>, także przez Ustawienia → Kontakt.</li>
+<li>Zgłoszenie powinno zawierać opis problemu oraz, jeśli to możliwe, model urządzenia, wersję systemu i wersję Gry.</li>
+<li>Wydawca odpowiada na reklamację w ciągu 14 dni od jej otrzymania na adres e-mail nadawcy.</li>
+<li>Konsument ma prawa związane ze zgodnością usługi cyfrowej z umową w zakresie określonym w ustawie o prawach konsumenta.</li>
+<li>Konsument może skorzystać z pozasądowych sposobów rozwiązywania sporów, w tym z pomocy powiatowego (miejskiego) rzecznika konsumentów oraz mediacji lub sądu polubownego przy Inspekcji Handlowej. Informacje: uokik.gov.pl.</li>
+</ol>
+
+<h2>§ 9. Zmiany Gry i Regulaminu</h2>
+<ol>
+<li>Wydawca może rozwijać i zmieniać Grę, a także zakończyć jej udostępnianie. Zainstalowana Gra działa bez serwera, więc zakończenie udostępniania jej nie wyłącza.</li>
+<li>Regulamin może się zmienić z ważnych powodów, w szczególności z powodu zmiany prawa, wymagań sklepu z aplikacjami lub funkcji Gry. Gra poinformuje o zmianie po aktualizacji i poprosi o akceptację nowej wersji. Użytkownik, który jej nie akceptuje, może odinstalować Grę.</li>
+<li>Jeśli w Grze pojawią się reklamy lub funkcje płatne, ich zasady zostaną opisane przed wprowadzeniem.</li>
+<li>Aktualny Regulamin jest dostępny w Ustawieniach Gry oraz pod adresem <a href="https://przemo98156.github.io/dragon-swoop/regulamin.html">https://przemo98156.github.io/dragon-swoop/regulamin.html</a>.</li>
+</ol>
+
+<h2>§ 10. Postanowienia końcowe</h2>
+<ol>
+<li>Regulamin podlega prawu polskiemu. Nie pozbawia to konsumentów mieszkających w innych państwach ochrony wynikającej z bezwzględnie obowiązujących przepisów państwa ich zwykłego pobytu.</li>
+<li>Jeśli któreś postanowienie okaże się nieważne, pozostałe zachowują moc.</li>
+<li>Regulamin sporządzono w języku polskim i angielskim. W razie rozbieżności rozstrzyga wersja polska./li>
+</ol>
+</body></html>
